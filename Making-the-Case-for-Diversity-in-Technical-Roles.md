@@ -1,0 +1,18 @@
+**Introduction**
+The tech industry is a fast-growing one, which means there’s more demand for qualified people than ever before. As we continue to move toward an economy driven by technology, companies need to be sure that the talent they hire reflects their target audiences. If you want to attract more diverse customers and employees, it makes sense that your workforce should reflect that audience as well -- but what does this mean exactly?
+
+**Diversify your recruiting sources**
+The best way to build a diverse technical team is by reaching out to different organizations and communities. You can do this by:
+reaching out directly through your network, or
+finding organizations that have a similar mission and values as yours. These might include professional associations in the industry, gender-diverse groups within it, or other groups that are specifically focused on diversity in the workplace (like Black Women In Engineering). Then reach out to them! They often have open positions available for people who would be great additions to their team.
+
+**Hiring diverse candidates benefits everyone.**
+Diversity can mean more than just gender and race—it's also about age, culture, education level and other characteristics that may seem less obvious when you look at resumes or watch someone interact at an interview. When companies hire for technical roles based on their own biases instead of using objective criteria (such as skill sets), they're missing out on the most qualified candidates who would be able to help them grow their business in a positive way.
+Diversity is good for your customers too! A diverse team will likely have access to a broader range of skillsets than those within your organization, which means they'll be able to provide superior customer service while avoiding issues common among smaller teams who lack these resources due to limited expertise outside their own departmental walls.* Diversity is also beneficial economically speaking: Research shows that companies with inclusive cultures tend "to perform better financially" because these employees are less likely than others within those organizations believe discrimination exists.
+
+**Many companies are actively seeking out diverse candidates to fill these roles.**
+Diversity is a hot topic in the tech industry, and many companies are working to increase diversity in their workforce. The goal is not only for companies to hire more women and people of color but also for them to retain those employees who might otherwise leave the company or move on to other jobs. This can be tricky since it’s difficult for managers at all levels of an organization (from entry-level workers up through senior executives) who don't have experience with people from different backgrounds or experiences—or even worse: those who haven't worked with anyone from another culture before!
+But here's where things get interesting: Many leaders believe that having a diverse team can help bring fresh ideas and perspectives into an organization—and ultimately make it better than it was before!
+
+**Conclusion**
+To sum it up, diversity and inclusion are critical to the future of our industry. We need to recognize that there are more than just white men in tech and actively seek out diverse candidates when hiring for technical roles. If your company isn't already doing this, then perhaps it's time you start thinking about the long-term consequences of not diversifying your workforce. It’s not just about how much money you can make or what kind of customers you attract; it's about who is working for us and how we treat them as colleagues rather than numbers on a spreadsheet.
